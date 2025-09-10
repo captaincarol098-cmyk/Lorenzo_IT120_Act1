@@ -20,7 +20,7 @@ $ git status
 $ git add --all
 $ git status
 $ git commit -m "Update Readme.txt and remove Test.py"
-$ git checkout main
+$ git checkout master
 
 
 
