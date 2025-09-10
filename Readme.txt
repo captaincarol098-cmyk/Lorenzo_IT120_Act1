@@ -13,6 +13,15 @@ $ git status
 $ git commit -m "Add required files"
 $ git status
 
+(Branch 2)
+
+$ git status
+$ git add --all
+$ git status
+$ git commit -m "Add amends in the Education.txt and update the Readme.txt"
+$ git status
+$ git checkout Lorenzo_B3
+
 
 
 
