@@ -26,6 +26,14 @@ $ git add .
 $ git commit -m "Update all the files with required amends"
 $ git checkout Lorenzo_B1
 
+(Branch 1)
+$ git status
+$ git add --all
+$ git status
+$ git commit -m "Add amends in the Profile.txt and update the Readme.txt"
+$ git status
+$ git checkout Lorenzo_B2
+
 
 
 
