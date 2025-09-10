@@ -5,3 +5,10 @@ Gender: Female
 Age: 33
 Birthday: July 20, 1992
 Contacts: +639482166860
+Birthplace: Tagbilaran City, Bohol
+Religion: Pentecostal
+Father's name: Roel A. Lorenzo
+Occupation: Deceased
+Mother's name: Nenita G. Lorenzo
+Occupation: Housewife
+
