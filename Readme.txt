@@ -39,3 +39,18 @@ $ git checkout Lorenzo_B2
 
 
 
+commit f9a6380e676eb203655d585ba246c46ba03b7606
+Author: captaincarol089-cmyk <captaincarol09@gmail.com>
+Date:   Thu Sep 11 06:54:31 2025 +0800
+
+    Update the Background.txt
+
+diff --git a/Background.txt b/Background.txt
+index 2506778..c02fb22 100644
+--- a/Background.txt
++++ b/Background.txt
+@@ -1,3 +1 @@
+ Language: Bisaya, Tagalog
+-Person to be contacted: Nenita G. Lorenzo
+-Address: Purok 5 A Dahican, Caloc-an, Magallanes, Agusan del Norte
+\ No newline at end of file
