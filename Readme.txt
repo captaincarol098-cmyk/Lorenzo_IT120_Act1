@@ -62,12 +62,11 @@ $ git commit -m "Update Readme.txt and remove Test.py"
 $ git show Lorenzo_B1:Readme.txt > Readme_B1.txt
 $ git show Lorenzo_B2:Readme.txt > Readme_B2.txt
 $ git show Lorenzo_B3:Readme.txt > Readme_B3.txt
-$ git type Readme_B1.txt >> Readme.txt
-$ git type Readme_B2.txt >> Readme.txt
-$ git type Readme_B3.txt >> Readme.txt
+$ git status
 $ git add Readme.txt
-$ git commit -m "Combined Readme.txt from Lorenzo_B1, Lorenzo_B2, and Lorenzo_B3 into Lorenzo_B4"
-
+$ git commit -m "Append contents from Lorenzo_B1, Lorenzo_B2, and Lorenzo_B3 into Readme.txt"
+$ git status
+$ git checkout master
 
 
 
